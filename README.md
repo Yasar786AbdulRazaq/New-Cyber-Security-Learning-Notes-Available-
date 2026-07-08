@@ -164,11 +164,11 @@ This repository is created for educational purposes to help students and cyberse
 
 ---
 
-🧠 **Author:** *[Sharmeen Fatima](https://github.com/sharmeen-fatima)*  
+🧠 **Author:** *[Yasar abdul Razaq](Yasardeveloper786@gmail.com))*  
 📅 **Last Updated:** *29 June 2026*  
 
 - **📫 Feel free to reach out: **✉️ (Sharmeenfatima67@gmail.com).****
-- ***✒ For more information about Digital_Forensic & Ethical_Hacking and updates Join **[Whatsapp Channel](https://whatsapp.com/channel/0029VbAqY7w002TIRJYUHG3X).*****
+- ***✒ For more information about Digital_Forensic & Ethical_Hacking and updates Join **[Whatsapp Channel](https://whatsapp.com/channel/0029Vb13cCd35fLqqirmCE3I).*****
 
 
 ***“Learning never stops — stay curious, stay creative!”***
